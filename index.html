@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gemma Game Master</title>
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <h1>Gemma Game Master</h1>
+        <p>FunctionGemma-powered text adventure with real-time tool use</p>
+      </header>
+
+      <div class="game-container">
+        <div class="left-column">
+          <div class="canvas-wrapper">
+            <canvas id="game-canvas"></canvas>
+          </div>
+
+          <details id="debug-panel" open>
+            <summary>Model Debug Log</summary>
+            <div id="debug-log"></div>
+          </details>
+        </div>
+
+        <div class="chat-panel">
+          <div id="chat-log"></div>
+          <form id="input-form">
+            <input
+              type="text"
+              id="player-input"
+              placeholder="What do you do?"
+              autocomplete="off"
+            />
+            <button type="submit">Send</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div id="loading-overlay">
+      <h2>Loading Game Master...</h2>
+      <div class="loading-bar">
+        <div id="loading-progress"></div>
+      </div>
+      <span id="loading-text">Initializing...</span>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
