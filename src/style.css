@@ -196,6 +196,80 @@ button[type="submit"]:hover {
   font-size: 0.875rem;
 }
 
+/* Help panel */
+.help-panel {
+  width: 220px;
+  flex-shrink: 0;
+  background: #16213e;
+  border-radius: 8px;
+  border: 1px solid #4a4a6a;
+  padding: 1rem;
+  font-size: 0.8rem;
+  overflow-y: auto;
+}
+
+.help-panel h3 {
+  color: #ffd700;
+  margin-bottom: 0.75rem;
+  font-size: 1rem;
+}
+
+.help-section {
+  margin-bottom: 1rem;
+}
+
+.help-section h4 {
+  color: #8b949e;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  margin-bottom: 0.4rem;
+  letter-spacing: 0.5px;
+}
+
+.help-section ul {
+  list-style: none;
+  color: #c9d1d9;
+}
+
+.help-section li {
+  margin-bottom: 0.3rem;
+  line-height: 1.4;
+}
+
+.help-section kbd {
+  background: #30363d;
+  border: 1px solid #484f58;
+  border-radius: 3px;
+  padding: 0.1rem 0.3rem;
+  font-family: monospace;
+  font-size: 0.7rem;
+  margin-right: 0.1rem;
+}
+
+.entity-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.entity-list .emoji {
+  font-size: 1rem;
+  width: 1.2rem;
+  text-align: center;
+}
+
+.powered-by {
+  margin-top: 1.5rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #30363d;
+}
+
+.powered-by p {
+  color: #6e7681;
+  font-size: 0.7rem;
+  line-height: 1.4;
+}
+
 /* Debug panel */
 #debug-panel {
   background: #0d1117;
